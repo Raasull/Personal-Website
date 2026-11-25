@@ -39,6 +39,7 @@ body {
   font-family: "Plus Jakarta Sans", sans-serif;
   font-size: 14px;
   line-height: 1.65;
+  word-spacing: normal;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -88,7 +89,7 @@ a {
 .brand-name {
   font-size: 16px;
   font-weight: 600;
-  letter-spacing: -0.035em;
+  letter-spacing: -0.02em;
 }
 
 .brand-role {
@@ -246,53 +247,13 @@ a {
     inset 0 1px 0 rgba(255, 255, 255, 0.08);
 }
 
-.window-bar {
-  height: 50px;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 0 24px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
-  background: linear-gradient(100deg, #454545, #282828 44%, #393939);
-}
-
-.window-dot {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  box-shadow: 0 0 12px currentColor;
-}
-
-.dot-red {
-  background: #fa625b;
-  color: rgba(250, 98, 91, 0.4);
-}
-
-.dot-yellow {
-  background: #f5c34e;
-  color: rgba(245, 195, 78, 0.4);
-}
-
-.dot-green {
-  background: #48c567;
-  color: rgba(72, 197, 103, 0.4);
-}
-
-.window-mark {
-  margin-left: auto;
-  color: rgba(255, 255, 255, 0.47);
-  font-size: 25px;
-  font-weight: 400;
-  line-height: 1;
-}
-
 .hero-content {
-  min-height: clamp(450px, calc(78vh - 50px), 700px);
+  min-height: clamp(450px, 78vh, 700px);
   display: grid;
   grid-template-columns: minmax(0, 1.2fr) minmax(220px, 0.8fr);
   align-items: center;
   gap: clamp(36px, 7vw, 100px);
-  padding: 40px clamp(36px, 7vw, 92px) 56px;
+  padding: clamp(44px, 6vw, 64px) clamp(36px, 7vw, 92px);
 }
 
 .hero-copy {
@@ -315,13 +276,22 @@ a {
 
 h1,
 h2,
+h3,
 p {
   margin-top: 0;
 }
 
 h1,
-h2 {
-  letter-spacing: -0.065em;
+h2,
+h3 {
+  letter-spacing: -0.02em;
+  word-spacing: normal;
+}
+
+p,
+dd,
+span {
+  word-spacing: normal;
 }
 
 .hero-content h1 {
@@ -342,7 +312,7 @@ h2 {
   color: #e7e7e7;
   font-size: clamp(15px, 1.5vw, 18px);
   font-weight: 500;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.02em;
   line-height: 1.45;
 }
 
@@ -352,9 +322,9 @@ h2 {
   width: min(100%, 360px);
   aspect-ratio: 4 / 5;
   margin: 0;
-  padding: 8px;
   overflow: hidden;
   border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
   background: rgba(255, 255, 255, 0.035);
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.22);
 }
@@ -370,31 +340,6 @@ h2 {
 
 .profile-frame:hover .profile-photo {
   filter: grayscale(0);
-}
-
-.profile-monogram {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  color: rgba(255, 255, 255, 0.86);
-  font-size: clamp(64px, 8vw, 96px);
-  font-weight: 500;
-  letter-spacing: -0.11em;
-  transform: translate(-55%, -58%);
-}
-
-.profile-frame figcaption {
-  position: absolute;
-  right: 22px;
-  bottom: 20px;
-  left: 22px;
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-  color: rgba(255, 255, 255, 0.62);
-  font-family: "JetBrains Mono", monospace;
-  font-size: 8px;
-  letter-spacing: 0.08em;
 }
 
 .status-card {
@@ -576,14 +521,14 @@ h2 {
 
 .art-one {
   font-size: clamp(100px, 18vw, 225px);
-  letter-spacing: -0.12em;
+  letter-spacing: -0.02em;
   line-height: 1;
 }
 
 .art-two {
   font-family: "JetBrains Mono", monospace;
   font-size: clamp(68px, 11vw, 136px);
-  letter-spacing: -0.11em;
+  letter-spacing: -0.02em;
 }
 
 .art-three {
@@ -608,7 +553,7 @@ h2 {
 .work-caption strong {
   font-size: 15px;
   font-weight: 600;
-  letter-spacing: -0.025em;
+  letter-spacing: -0.02em;
 }
 
 .work-caption small {
@@ -760,14 +705,14 @@ h2 {
   color: rgba(255, 255, 255, 0.83);
   font-size: clamp(110px, 17vw, 220px);
   font-weight: 700;
-  letter-spacing: -0.12em;
+  letter-spacing: -0.02em;
   line-height: 1;
 }
 
 .code-mark {
   font-family: "JetBrains Mono", monospace;
   font-size: clamp(72px, 11vw, 145px);
-  letter-spacing: -0.12em;
+  letter-spacing: -0.02em;
 }
 
 .robot-mark {
@@ -849,7 +794,7 @@ h2 {
   margin: 0 0 12px;
   font-size: clamp(20px, 2.8vw, 27px);
   font-weight: 500;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.02em;
 }
 
 .info-copy > p {
@@ -1426,20 +1371,9 @@ h2 {
     border-radius: 19px 19px 3px 3px;
   }
 
-  .window-bar {
-    height: 42px;
-    gap: 8px;
-    padding: 0 16px;
-  }
-
-  .window-dot {
-    width: 8px;
-    height: 8px;
-  }
-
   .hero-content {
     min-height: 450px;
-    padding: 42px 22px 65px;
+    padding: 44px 22px;
   }
 
   .hero-content h1 {
@@ -1743,7 +1677,7 @@ h2 {
   color: #e8e8e8;
   font-size: 14px;
   font-weight: 500;
-  letter-spacing: -0.025em;
+  letter-spacing: -0.02em;
 }
 
 .receiver-actions {
@@ -2136,7 +2070,7 @@ h2 {
   color: #ededed;
   font-size: clamp(16px, 2vw, 20px);
   font-weight: 500;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.02em;
   line-height: 1.3;
 }
 
