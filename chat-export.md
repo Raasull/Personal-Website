@@ -236,3 +236,13 @@ Add the chat to the Markdown file.
 ### Assistant
 
 Appended this conversation to `chat-export.md`, preserving the existing export.
+
+## Recent conversation
+
+### User
+
+Add what is not added to the Markdown file.
+
+### Assistant
+
+Reviewed the existing documentation and current repository changes. Updated `chat-export.md` and `README.md` to cover the latest About-page reveal targets, project-detail reveal behavior, responsive scroll handling, image hover refinement, and the JavaScript reveal timing adjustments.

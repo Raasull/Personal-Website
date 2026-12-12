@@ -7,8 +7,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261121">
-  <script src="js/script.js?v=20261121" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=20261212-7">
+  <script src="js/script.js?v=20261212-7" defer></script>
 </head>
 <body class="info-page">
 
@@ -33,142 +33,109 @@
   </header>
 
   <main class="page-shell info-shell">
-    <section id="about-intro" class="page-heading signal-intro" data-reveal>
+    <section id="about-intro" class="page-heading about-intro" data-reveal>
       <p class="eyebrow">About / Field notes</p>
       <h1>I study systems.<br>I build to learn<span class="heading-period">.</span></h1>
       <p class="info-intro">I’m an Information Systems student at ADA University. This page tracks the code, coursework, and hardware I’m working through.</p>
     </section>
 
-    <section class="frequency-experience" data-frequency-tuner aria-labelledby="receiver-title">
-      <div class="receiver-console" data-reveal>
-        <header class="receiver-header">
-          <div class="receiver-identity">
-            <span class="receiver-mark" aria-hidden="true">∿</span>
-            <div>
-              <p class="receiver-kicker">RG / ABOUT RECEIVER 01</p>
-              <h2 id="receiver-title">Tune in to my work</h2>
-            </div>
+    <section class="about-game" aria-label="Rasul Guliyev profile platform game">
+      <div class="game-console">
+        <header class="game-hud">
+          <div class="game-hud-status">
+            <span class="game-stage-label">STAGE // ABOUT RASUL</span>
+            <output class="game-block-count" data-game-block-count aria-live="polite">BLOCKS: 0/4</output>
           </div>
-          <div class="receiver-actions">
-            <button class="receiver-button decrypt-all-button" type="button" data-decrypt-all aria-pressed="false">
-              Decrypt All / Standard View
-            </button>
-            <button class="receiver-button audio-toggle" type="button" data-audio-toggle aria-pressed="false">
-              AUDIO: OFF
-            </button>
+          <div class="game-progress" role="progressbar" aria-label="Profile blocks unlocked" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0" data-game-progress>
+            <span data-game-progress-fill></span>
+          </div>
+          <div class="game-hud-actions">
+            <button class="game-hud-button" type="button" data-game-sound aria-pressed="false">[ SOUND: OFF ]</button>
           </div>
         </header>
 
-        <div class="receiver-readouts">
-          <div class="receiver-readout">
-            <span class="readout-label">FREQ</span>
-            <output class="frequency-value" data-frequency-readout for="frequency-slider">88.0 MHz</output>
-          </div>
-          <div class="receiver-readout">
-            <span class="readout-label">SIGNALS LOCKED</span>
-            <output class="lock-count" data-lock-count aria-live="polite">0/4</output>
-          </div>
-          <div class="receiver-state" data-signal-state aria-live="polite">
-            <span class="state-light" aria-hidden="true"></span>
-            <span data-signal-label>SIGNAL: NOISY</span>
-          </div>
-        </div>
-
-        <div class="receiver-progress" role="progressbar" aria-label="Frequencies synchronized" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0" data-frequency-progress>
-          <span data-frequency-progress-fill></span>
-        </div>
-
-        <div class="scope-frame">
-          <canvas class="signal-scope" data-signal-scope width="900" height="160" role="img" aria-label="Live oscilloscope waveform showing the current signal quality">
-            A live waveform visualizes signal clarity as you tune the frequency.
+        <div class="game-stage-frame">
+          <canvas
+            id="about-game-canvas"
+            class="about-game-canvas"
+            width="960"
+            height="300"
+            tabindex="0"
+            role="img"
+            aria-label="Platform game stage. Use the arrow keys or W, A, and D to move, and Space to jump. Strike mystery blocks from underneath to unlock profile notes. At 4/4, enter or click the exit portal to open projects."
+          >
+            Move with the arrow keys or A and D. Jump with Space, Up, or W. Mystery blocks unlock only when struck from below. At 4/4, enter the exit portal to open projects.
           </canvas>
-          <span class="scope-scale scope-scale-top" aria-hidden="true">+1.0</span>
-          <span class="scope-scale scope-scale-bottom" aria-hidden="true">−1.0</span>
-        </div>
-
-        <div class="tuner-controls">
-          <div class="tuner-caption">
-            <label for="frequency-slider">MANUAL TUNING</label>
-            <span>Drag · tap a marker · or use ← →</span>
-          </div>
-          <div class="frequency-track">
-            <div class="frequency-ticks" aria-hidden="true"></div>
-            <input id="frequency-slider" class="frequency-slider" type="range" min="88" max="108" step="0.1" value="88" aria-label="Tune frequency from 88.0 to 108.0 megahertz" aria-valuetext="88.0 megahertz">
-            <div class="frequency-notches" aria-label="Profile frequencies">
-              <button class="frequency-notch" type="button" style="--notch-position: 17%" data-target-frequency="91.4" aria-label="Tune to 91.4 megahertz, background and education">
-                <span class="notch-pin" aria-hidden="true"></span><span class="notch-label">91.4</span>
-              </button>
-              <button class="frequency-notch" type="button" style="--notch-position: 39%" data-target-frequency="95.8" aria-label="Tune to 95.8 megahertz, technical toolkit">
-                <span class="notch-pin" aria-hidden="true"></span><span class="notch-label">95.8</span>
-              </button>
-              <button class="frequency-notch" type="button" style="--notch-position: 66%" data-target-frequency="101.2" aria-label="Tune to 101.2 megahertz, Hour of Code">
-                <span class="notch-pin" aria-hidden="true"></span><span class="notch-label">101.2</span>
-              </button>
-              <button class="frequency-notch" type="button" style="--notch-position: 88%" data-target-frequency="105.6" aria-label="Tune to 105.6 megahertz, robotics and hardware">
-                <span class="notch-pin" aria-hidden="true"></span><span class="notch-label">105.6</span>
-              </button>
+          <div class="game-finale-overlay" data-game-finale aria-hidden="true">
+            <p>STAGE COMPLETE // 100% PROFILE UNLOCKED</p>
+            <div class="game-finale-actions">
+              <button type="button" data-game-replay>[ REPLAY STAGE ↺ ]</button>
+              <button type="button" data-game-enter-projects>[ ENTER PROJECTS → ]</button>
             </div>
           </div>
-          <div class="frequency-range" aria-hidden="true"><span>88.0 MHz</span><span>108.0 MHz</span></div>
+        </div>
+
+        <div class="game-control-bar" aria-label="Touch controls">
+          <div class="game-control-buttons">
+            <button class="game-control-button" type="button" data-game-control="left" aria-label="Move left">[ ← LEFT ]</button>
+            <button class="game-control-button" type="button" data-game-control="right" aria-label="Move right">[ RIGHT → ]</button>
+            <button class="game-control-button game-jump-button" type="button" data-game-control="jump" aria-label="Jump">[ JUMP ↑ ]</button>
+          </div>
+          <p id="game-instructions" class="game-instructions">WASD / ARROWS MOVE · SPACE JUMP · HIT BLOCKS FROM BELOW</p>
         </div>
       </div>
 
-      <div class="profile-grid" aria-label="Profile signal channels">
-        <article class="profile-card" data-profile-card data-profile-frequency="91.4">
-          <header class="profile-card-header">
-            <span>CH 01 // INFORMATION SYSTEMS</span>
-            <span>91.4 MHz</span>
-          </header>
-          <div class="profile-card-content" aria-hidden="true">
-            <h2>My coursework</h2>
-            <p>I study Information Systems at ADA University through SITE 1101. [ADD A SPECIFIC CLASS TOPIC OR COURSE MOMENT.]</p>
+      <div class="game-profile-grid" aria-label="Personal profile notes">
+        <article class="game-profile-card" data-game-card="0">
+          <header class="game-profile-header">BLOCK 01 // WHO I AM</header>
+          <div class="game-profile-content" aria-hidden="true">
+            <p>[WRITE A SHORT PERSONAL INTRO ABOUT YOURSELF HERE]</p>
           </div>
-          <p class="decrypt-badge" data-decrypt-badge>[ TUNE TO 91.4 MHz TO DECRYPT ]</p>
+          <p class="game-lock-badge" data-game-lock-badge>[ HIT BLOCK 01 TO UNLOCK ]</p>
         </article>
 
-        <article class="profile-card" data-profile-card data-profile-frequency="95.8">
-          <header class="profile-card-header">
-            <span>CH 02 // TOOLS I USE</span>
-            <span>95.8 MHz</span>
-          </header>
-          <div class="profile-card-content" aria-hidden="true">
-            <h2>Code in this portfolio</h2>
-            <p>I use semantic HTML, CSS, vanilla JavaScript, and Git on this site. [ADD A TOOL YOU USED IN A COURSE PROJECT.]</p>
+        <article class="game-profile-card" data-game-card="1">
+          <header class="game-profile-header">BLOCK 02 // EDUCATION</header>
+          <div class="game-profile-content" aria-hidden="true">
+            <p class="game-profile-detail">Information Systems · ADA University</p>
+            <p>[WRITE ABOUT YOUR COURSES, STUDY APPROACH, OR ACADEMIC FOCUS HERE]</p>
           </div>
-          <p class="decrypt-badge" data-decrypt-badge>[ TUNE TO 95.8 MHz TO DECRYPT ]</p>
+          <p class="game-lock-badge" data-game-lock-badge>[ HIT BLOCK 02 TO UNLOCK ]</p>
         </article>
 
-        <article class="profile-card" data-profile-card data-profile-frequency="101.2">
-          <header class="profile-card-header">
-            <span>CH 03 // HOUR OF CODE</span>
-            <span>101.2 MHz</span>
-          </header>
-          <div class="profile-card-content" aria-hidden="true">
-            <h2>Teaching one idea at a time</h2>
-            <p>I ran an Hour of Code session for [ADD EXACT SCHOOL/CLASS NAME FOR HOUR OF CODE]. I used [ADD THE ACTIVITY OR PLATFORM] to teach [ADD ONE CONCEPT].</p>
+        <article class="game-profile-card" data-game-card="2">
+          <header class="game-profile-header">BLOCK 03 // SKILLS &amp; STACK</header>
+          <div class="game-profile-content" aria-hidden="true">
+            <p class="game-profile-detail">HTML · CSS · Vanilla JS · Git</p>
+            <p>[WRITE ABOUT WHAT YOU ENJOY BUILDING OR LEARNING HERE]</p>
           </div>
-          <p class="decrypt-badge" data-decrypt-badge>[ TUNE TO 101.2 MHz TO DECRYPT ]</p>
+          <p class="game-lock-badge" data-game-lock-badge>[ HIT BLOCK 03 TO UNLOCK ]</p>
         </article>
 
-        <article class="profile-card" data-profile-card data-profile-frequency="105.6">
-          <header class="profile-card-header">
-            <span>CH 04 // ROBOTICS &amp; HARDWARE</span>
-            <span>105.6 MHz</span>
-          </header>
-          <div class="profile-card-content" aria-hidden="true">
-            <h2>Code connected to hardware</h2>
-            <p>I worked on a robotics project with [ADD BOARD AND SENSORS]. [DESCRIBE ONE REAL BUG OR SENSOR ISSUE YOU FIXED.]</p>
+        <article class="game-profile-card" data-game-card="3">
+          <header class="game-profile-header">BLOCK 04 // PERSONAL NOTES</header>
+          <div class="game-profile-content" aria-hidden="true">
+            <p>[WRITE ABOUT YOUR HOBBIES, GOALS, OR INTERESTS OUTSIDE CLASS HERE]</p>
           </div>
-          <p class="decrypt-badge" data-decrypt-badge>[ TUNE TO 105.6 MHz TO DECRYPT ]</p>
+          <p class="game-lock-badge" data-game-lock-badge>[ HIT BLOCK 04 TO UNLOCK ]</p>
         </article>
       </div>
 
-      <div class="frequency-complete" data-frequency-complete aria-hidden="true">
-        <span>ALL FOUR SIGNALS LOCKED</span>
+      <div class="game-completion" data-game-completion aria-hidden="true">
+        <span>ALL BLOCKS UNLOCKED // PROFILE COMPLETE</span>
         <a href="projects.html">Explore My Projects <span aria-hidden="true">→</span></a>
       </div>
     </section>
   </main>
+
+  <div class="game-transition-overlay" data-game-transition aria-hidden="true">
+    <div class="game-transition-content">
+      <p>STAGE 01 CLEARED // LOADING PROJECTS...</p>
+      <div class="game-transition-loader" role="progressbar" aria-label="Loading projects">
+        <span></span>
+      </div>
+    </div>
+  </div>
 
   <footer class="site-footer">
     <div class="footer-inner">
