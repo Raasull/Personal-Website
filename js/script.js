@@ -219,7 +219,7 @@ if (document.getElementById('about-game-canvas')) {
     bounceOffset: 0,
     flashTime: null
   }));
-  const portal = { x: 895, y: 182, width: 38, height: 70 };
+  const portal = { x: 461, y: 182, width: 38, height: 70 };
   const profileCards = [...document.querySelectorAll('[data-game-card]')];
   const blockCount = document.querySelector('[data-game-block-count]');
   const progress = document.querySelector('[data-game-progress]');
@@ -303,7 +303,8 @@ if (document.getElementById('about-game-canvas')) {
   }
 
   function startTransition() {
-    if (isTransitioning || !blocks.every((block) => block.opened)) return;
+    const unlockedCount = blocks.filter((block) => block.opened).length;
+    if (isTransitioning || unlockedCount !== 4) return;
 
     isTransitioning = true;
     transitionElapsed = 0;
@@ -676,9 +677,10 @@ if (document.getElementById('about-game-canvas')) {
     if (
       !isTransitioning
       && portalElapsed !== null
-      && player.x + player.width > portal.x
-      && player.x < portal.x + portal.width
-      && player.y + player.height > portal.y
+      && blocks.filter((block) => block.opened).length === 4
+      && player.x + player.width > portal.x + 8
+      && player.x < portal.x + portal.width - 8
+      && player.y + player.height > portal.y + 10
       && player.y < portal.y + portal.height
     ) {
       startTransition();
@@ -790,7 +792,7 @@ if (document.getElementById('about-game-canvas')) {
   }
 
   function drawPortal() {
-    if (portalElapsed === null) return;
+    if (portalElapsed === null || blocks.filter((block) => block.opened).length !== 4) return;
 
     const progress = Math.min(portalElapsed / 0.64, 1);
     const bounce = 1 - Math.pow(1 - progress, 3) + Math.sin(progress * Math.PI) * 0.16;
@@ -831,9 +833,9 @@ if (document.getElementById('about-game-canvas')) {
     context.shadowColor = 'rgba(255, 255, 255, 0.55)';
     context.shadowBlur = 8;
     context.font = '500 9px "JetBrains Mono", monospace';
-    context.textAlign = 'right';
+    context.textAlign = 'center';
     context.textBaseline = 'bottom';
-    context.fillText('EXIT // PROJECTS →', stageWidth - 8, portal.y - 7 + bob);
+    context.fillText('EXIT // PROJECTS →', centerX, portal.y - 7 + bob);
     context.restore();
   }
 
@@ -1108,15 +1110,19 @@ if (document.getElementById('about-game-canvas')) {
   enterProjectsButton.addEventListener('click', startTransition);
 
   canvas.addEventListener('pointerdown', (event) => {
-    if (portalElapsed === null || isTransitioning) return;
+    if (
+      portalElapsed === null
+      || isTransitioning
+      || blocks.filter((block) => block.opened).length !== 4
+    ) return;
 
     const bounds = canvas.getBoundingClientRect();
     const x = ((event.clientX - bounds.left) / bounds.width) * stageWidth;
     const y = ((event.clientY - bounds.top) / bounds.height) * stageHeight;
     if (
-      x >= portal.x
-      && x <= portal.x + portal.width
-      && y >= portal.y
+      x >= portal.x + 8
+      && x <= portal.x + portal.width - 8
+      && y >= portal.y + 10
       && y <= portal.y + portal.height
     ) {
       startTransition();
