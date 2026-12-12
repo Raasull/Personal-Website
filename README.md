@@ -9,9 +9,11 @@ A minimalist, dark-themed portfolio for sharing my background and selected SITE 
 ## Pages
 
 - `index.html` — introduction and featured projects
-- `about.html` — Information Systems notes and a monochrome profile platformer
-- `projects.html` — overview of the three selected projects
-- `project-1.html`, `project-2.html`, `project-3.html` — engineering logs for Logic Gates, Hour of Code, and Robotics
+- `about.html` — personal profile cards and a monochrome platform game
+- `projects.html` — overview of the three SITE 1101 individual projects
+- `project-1.html` — Project #1: Logic Gates
+- `project-2.html` — Project #2: Hour of Code at School No. 157
+- `project-3.html` — Project #3: Robotics with LEGO Mindstorms EV3
 
 ## Project structure
 
@@ -52,7 +54,7 @@ Then open <http://localhost:8000>.
 
 - The sticky navigation pill aligns to the current page before it becomes visible, then follows hover and keyboard focus.
 - Project cards link directly to their detail pages.
-- The About page's canvas platformer uses instant WASD, arrow, and Space controls, underside block hits, personal profile unlocks, and a centered 4/4 warp gate.
+- The About page's canvas platformer uses WASD, arrow, and Space controls, underside block hits, four personal profile unlocks, and a centered 4/4 warp gate with an inset entry target.
 - Project cards and project detail pages show the official SITE 1101 course order: Logic Gates, Hour of Code, and Robotics.
 - Project detail pages embed the three YouTube demos and include direct external watch links.
 - The GitHub header action uses a fixed 40px circular button with the white logo asset.

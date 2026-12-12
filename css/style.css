@@ -197,6 +197,7 @@ a {
 .header-links .github-link {
   width: 40px;
   height: 40px;
+  aspect-ratio: 1;
   min-width: 40px;
   flex-shrink: 0;
   display: inline-flex;
@@ -205,10 +206,23 @@ a {
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 50%;
   outline: none;
+  overflow: visible;
   background: rgba(255, 255, 255, 0.025);
   box-shadow: none;
   color: #dedede;
   padding: 0;
+}
+
+.header-links .github-link:hover,
+.header-links .github-link:active {
+  border-color: rgba(255, 255, 255, 0.28);
+  border-radius: 50%;
+}
+
+.header-links .github-link:focus-visible {
+  border-radius: 50%;
+  outline: 2px solid rgba(255, 255, 255, 0.72);
+  outline-offset: 3px;
 }
 
 .github-logo-img {
@@ -1233,7 +1247,7 @@ span {
   }
 
   .site-header {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr auto;
     gap: 15px;
     padding: 18px;
   }
@@ -1243,15 +1257,20 @@ span {
   }
 
   .site-nav {
-    grid-column: 1;
+    grid-column: 1 / -1;
     grid-row: 2;
     justify-self: start;
   }
 
   .header-links {
-    grid-column: 1;
-    grid-row: 3;
+    grid-column: 2;
+    grid-row: 1;
+    align-self: start;
     font-size: 13px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(36px, 10vw, 54px);
   }
 
   .site-nav .nav-link {
@@ -1392,7 +1411,7 @@ span {
   }
 
   .info-shell .page-heading h1 {
-    font-size: 88px;
+    font-size: clamp(38px, 10.5vw, 56px);
   }
 
   .info-shell .page-heading .info-intro {
@@ -1864,9 +1883,9 @@ span {
 .game-profile-card {
   position: relative;
   min-width: 0;
-  min-height: 154px;
+  min-height: 172px;
   overflow: hidden;
-  padding: 18px 19px;
+  padding: 18px 19px 42px;
   border: 1px solid rgba(255, 255, 255, 0.06);
   border-radius: 8px;
   background: linear-gradient(135deg, rgba(255, 255, 255, 0.025), transparent 76%);
@@ -2043,7 +2062,7 @@ span {
 
 @media (max-width: 540px) {
   .info-shell .about-intro h1 {
-    font-size: clamp(43px, 12vw, 60px);
+    font-size: clamp(38px, 10.5vw, 56px);
   }
 
   .game-hud {
@@ -2098,8 +2117,8 @@ span {
   }
 
   .game-profile-card {
-    min-height: 142px;
-    padding: 17px;
+    min-height: 160px;
+    padding: 17px 17px 40px;
   }
 
   .game-finale-overlay {

@@ -219,7 +219,13 @@ if (document.getElementById('about-game-canvas')) {
     bounceOffset: 0,
     flashTime: null
   }));
-  const portal = { x: 461, y: 182, width: 38, height: 70 };
+  const portal = {
+    x: 461,
+    y: 182,
+    width: 38,
+    height: 70,
+    core: { x: 473, y: 196, width: 14, height: 42 }
+  };
   const profileCards = [...document.querySelectorAll('[data-game-card]')];
   const blockCount = document.querySelector('[data-game-block-count]');
   const progress = document.querySelector('[data-game-progress]');
@@ -680,10 +686,10 @@ if (document.getElementById('about-game-canvas')) {
       !isTransitioning
       && portalElapsed !== null
       && blocks.filter((block) => block.opened).length === 4
-      && player.x + player.width > portal.x + 8
-      && player.x < portal.x + portal.width - 8
-      && player.y + player.height > portal.y + 10
-      && player.y < portal.y + portal.height
+      && player.x + player.width / 2 > portal.core.x
+      && player.x + player.width / 2 < portal.core.x + portal.core.width
+      && player.y + player.height > portal.core.y
+      && player.y < portal.core.y + portal.core.height
     ) {
       startTransition();
     }
@@ -1122,10 +1128,10 @@ if (document.getElementById('about-game-canvas')) {
     const x = ((event.clientX - bounds.left) / bounds.width) * stageWidth;
     const y = ((event.clientY - bounds.top) / bounds.height) * stageHeight;
     if (
-      x >= portal.x + 8
-      && x <= portal.x + portal.width - 8
-      && y >= portal.y + 10
-      && y <= portal.y + portal.height
+      x >= portal.core.x
+      && x <= portal.core.x + portal.core.width
+      && y >= portal.core.y
+      && y <= portal.core.y + portal.core.height
     ) {
       startTransition();
     }

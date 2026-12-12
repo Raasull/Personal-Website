@@ -7,8 +7,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261212-16">
-  <script src="js/script.js?v=20261212-16" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=20261212-17">
+  <script src="js/script.js?v=20261212-17" defer></script>
 </head>
 <body class="projects-page">
 
@@ -46,15 +46,15 @@
       <div class="log-sections">
         <section class="log-section" data-reveal>
           <h2>01 / CONTEXT</h2>
-          <p>Designed, assembled, and programmed an autonomous LEGO Mindstorms EV3 robot to track a black line on a white surface using reflected light intensity.</p>
+          <p>I designed, assembled, and programmed an autonomous LEGO Mindstorms EV3 robot to follow a black line on a white surface using reflected light.</p>
         </section>
         <section class="log-section" data-reveal>
-          <h2>02 / WHAT WE BUILT &amp; CODED</h2>
-          <p>Fitted the robot with a color sensor (Port 3) and dual drive motors (Ports B, C). Wrote the MakeCode JavaScript program with on-brick calibration (<code>black</code> + <code>target</code>), an exponential moving filter (60%/40%) to reduce sensor noise, a PD controller (<code>Kp = 15</code>, <code>Kd = 12</code>), curve deceleration, and a 1200ms line-loss sweep routine.</p>
+          <h2>02 / WHAT I ACTUALLY DID</h2>
+          <p>I fitted the robot with a color sensor (Port 3) and dual drive motors (Ports B and C). In MakeCode JavaScript, I added on-brick calibration (<code>black</code> and <code>target</code>), a 60/40 moving filter to reduce sensor noise, a PD controller (<code>Kp = 15</code>, <code>Kd = 12</code>), slower turns, and a 1200ms line-loss sweep.</p>
         </section>
         <section class="log-section" data-reveal>
           <h2>03 / TAKEAWAY</h2>
-          <p>Lab lighting flicker destabilized sensor readings—implementing on-brick calibration and tuning PD coefficients resolved the physical environment unpredictability.</p>
+          <p>Changing light in the lab made the sensor readings less steady than expected. Calibrating on the EV3 and adjusting the PD values made the robot follow the line more reliably.</p>
         </section>
       </div>
       <figure class="log-figure">
