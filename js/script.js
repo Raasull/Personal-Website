@@ -74,6 +74,9 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     window.addEventListener("resize", updatePill);
+    if (document.fonts?.ready) {
+      document.fonts.ready.then(updatePill);
+    }
   });
 });
 

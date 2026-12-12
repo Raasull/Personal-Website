@@ -1,6 +1,6 @@
 # Rasul Guliyev — Personal Portfolio
 
-A minimalist, dark-themed portfolio for sharing my background and selected SITE 1101 work. The site is built with semantic HTML, CSS, and vanilla JavaScript, with no build step or runtime dependencies.
+A responsive, dark minimalist portfolio for my background and SITE 1101: Principles of Information Systems work at ADA University. It uses semantic HTML, CSS, and vanilla JavaScript, with no build step or runtime dependencies.
 
 ## Live site
 
@@ -8,12 +8,60 @@ A minimalist, dark-themed portfolio for sharing my background and selected SITE 
 
 ## Pages
 
-- `index.html` — introduction and featured projects
-- `about.html` — personal profile cards and a monochrome platform game
-- `projects.html` — overview of the three SITE 1101 individual projects
+- `index.html` — introduction, portrait, and featured project cards
+- `about.html` — personal profile cards and a canvas platform game
+- `projects.html` — overview of the three SITE 1101 projects
 - `project-1.html` — Project #1: Logic Gates
-- `project-2.html` — Project #2: Hour of Code at School No. 157
-- `project-3.html` — Project #3: Robotics with LEGO Mindstorms EV3
+- `project-2.html` — Project #2: Hour of Code
+- `project-3.html` — Project #3: Robotics
+
+## Portfolio content
+
+### Home
+
+The hero introduces me with the heading:
+
+> Hi, I'm Rasul.<br>
+> 17, CS student,<br>
+> a curious person.
+
+The accompanying introduction is: “I'm a first-year Computer Science student at ADA University. I like experiencing new things, listening to music, and figuring out how systems work.”
+
+### About
+
+The About page is headed “A bit about me.” Its four unlockable profile cards cover:
+
+- **Who I Am:** My name is Rasul. I am a 17-year-old Computer Science student. I like skiing, guitar, and editing.
+- **Education & Qualifications:** I am currently studying at ADA University. Before university, I completed an IT course and earned a certificate in HTML, CSS, JavaScript, PHP, and MySQL.
+- **Interests:** I am interested in making apps, creating services, and also in cybersecurity.
+- **Activities:** I used to practice karate from age 7 to 14. I like learning songs on guitar by watching, and I enjoy skiing a lot.
+
+### SITE 1101 projects
+
+The Home and Projects pages link each card directly to its corresponding detail page:
+
+#### Project #1: Logic Gates
+
+I built a two-input OR gate on a breadboard using Resistor-Transistor Logic (RTL). The circuit used a 9V supply, parallel NPN transistors, current-limiting and pull-down resistors, push-button inputs, and an LED output. Pressing either button turned on the LED; releasing both returned the output to logic 0.
+
+#### Project #2: Hour of Code
+
+In 2026, Team 17 helped run an Hour of AI workshop for 8th-grade students at Secondary School No. 157 in Baku. We introduced algorithms, AI, and IT pathways, then worked through Microsoft MakeCode Arcade's Bug Arena tasks on loops, angles, and variables. We shared laptops and gave students Certificates of Completion.
+
+#### Project #3: Robotics
+
+I programmed an autonomous LEGO Mindstorms EV3 robot to follow a black line using reflected-light readings from a color sensor. The project used on-brick calibration, a moving filter to reduce sensor noise, a PD controller, slower turns, and a line-loss recovery sweep. The changing lab light made calibration and controller tuning important.
+
+Each detail page uses the same engineering log structure: `01 / CONTEXT`, `02 / WHAT I ACTUALLY DID`, and `03 / TAKEAWAY`. Each also includes a project demo embed and a direct YouTube link.
+
+## Design and interactions
+
+- The site uses a `#0a0a0a` background, subtle borders, Plus Jakarta Sans for interface and body text, and JetBrains Mono for labels and technical metadata.
+- A shared sticky navbar and footer appear on every page. The animated navbar pill tracks the current page; Projects remains active on all three project detail pages.
+- Project cards are keyboard accessible, link directly to their details, and use matching hover and focus treatments.
+- Project thumbnails use local images with descriptive alt text and `object-fit: cover`.
+- Scroll reveals and transitions respect the visitor’s reduced-motion preference.
+- The About page game uses WASD, arrow keys, or the on-screen controls to move; Space, Up, or W to jump. The jump velocity is `-9.8`. Hit each of the four blocks from below to unlock its profile card. The 4/4 exit gate is centered at `(461, 182)` and opens the Projects page only after all four blocks are unlocked.
 
 ## Project structure
 
@@ -31,6 +79,7 @@ A minimalist, dark-themed portfolio for sharing my background and selected SITE 
 │   └── script.js
 └── assets/
     └── images/
+        ├── mainprofile-public.jpg
         ├── profile.jpg
         ├── github-white-icon.png
         ├── project-1-thumb.jpg
@@ -38,7 +87,7 @@ A minimalist, dark-themed portfolio for sharing my background and selected SITE 
         └── project-3-thumb.jpg
 ```
 
-The three project thumbnails are custom 16:9 illustrations for the Logic Gates, Hour of Code, and EV3 Robotics projects. The GitHub header button uses the existing white PNG logo, and the profile frame uses `assets/images/profile.jpg`.
+The home page uses `mainprofile-public.jpg` for the portrait. The three 16:9 project thumbnails are custom illustrations. The GitHub navbar button uses the white logo asset.
 
 ## Run locally
 
@@ -49,16 +98,3 @@ python3 -m http.server 8000
 ```
 
 Then open <http://localhost:8000>.
-
-## Interactions
-
-- The sticky navigation pill aligns to the current page before it becomes visible, then follows hover and keyboard focus.
-- Project cards link directly to their detail pages.
-- The About page's canvas platformer uses WASD, arrow, and Space controls, underside block hits, four personal profile unlocks, and a centered 4/4 warp gate with an inset entry target.
-- Project cards and project detail pages show the official SITE 1101 course order: Logic Gates, Hour of Code, and Robotics.
-- Project detail pages embed the three YouTube demos and include direct external watch links.
-- The GitHub header action uses a fixed 40px circular button with the white logo asset.
-- Scroll reveals and transitions respect reduced-motion preferences.
-- Reveal targets fade in from below with staggered timing and viewport-aware loading.
-- Project media frames include a subtle hover and focus-friendly border treatment.
-- Shared page styling and interactions live in `css/style.css` and `js/script.js`.
