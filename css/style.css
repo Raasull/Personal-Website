@@ -1824,11 +1824,14 @@ span {
   min-width: 0;
   display: grid;
   gap: 8px;
+  min-height: 72px;
   padding: 14px 15px;
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 6px;
   color: inherit;
   text-decoration: none;
+  overflow-wrap: normal;
+  word-spacing: normal;
   transition: border-color 180ms ease, background-color 180ms ease;
 }
 
@@ -1854,6 +1857,8 @@ span {
   font-size: 9px;
   font-weight: 400;
   line-height: 1.55;
+  word-spacing: normal;
+  overflow-wrap: normal;
 }
 
 .game-profile-card {
@@ -1922,13 +1927,13 @@ span {
 .game-profile-content {
   max-width: 420px;
   margin-top: 18px;
-  filter: blur(3px);
-  opacity: 0.48;
-  transition: filter 320ms ease, opacity 320ms ease;
+  visibility: hidden;
+  opacity: 0;
+  transition: visibility 320ms ease, opacity 320ms ease;
 }
 
 .game-profile-card.is-unlocked .game-profile-content {
-  filter: blur(0);
+  visibility: visible;
   opacity: 1;
 }
 
@@ -1948,22 +1953,20 @@ span {
 
 .game-lock-badge {
   position: absolute;
-  top: 50%;
-  left: 50%;
+  right: 19px;
+  bottom: 14px;
   z-index: 1;
   width: max-content;
   max-width: calc(100% - 24px);
   margin: 0;
-  padding: 7px 9px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 3px;
-  background: rgba(13, 13, 15, 0.92);
-  color: #b5b5bb;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #77777e;
   font-family: "JetBrains Mono", monospace;
   font-size: 8px;
   letter-spacing: 0.025em;
-  text-align: center;
-  transform: translate(-50%, -50%);
+  text-align: right;
   transition: opacity 220ms ease, visibility 220ms ease;
 }
 

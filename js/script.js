@@ -281,7 +281,9 @@ if (document.getElementById('about-game-canvas')) {
       const unlocked = blocks[index].opened;
       card.classList.toggle('is-unlocked', unlocked);
       card.querySelector('.game-profile-content').setAttribute('aria-hidden', String(!unlocked));
-      card.querySelector('[data-game-lock-badge]').setAttribute('aria-hidden', String(unlocked));
+      const lockBadge = card.querySelector('[data-game-lock-badge]');
+      lockBadge.textContent = `LOCKED // HIT BLOCK ${String(index + 1).padStart(2, '0')}`;
+      lockBadge.setAttribute('aria-hidden', String(unlocked));
     });
 
     completion.classList.toggle('is-visible', complete);
