@@ -7,8 +7,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261212-10">
-  <script src="js/script.js?v=20261212-10" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=20261212-11">
+  <script src="js/script.js?v=20261212-11" defer></script>
 </head>
 <body class="projects-page">
 
@@ -48,15 +48,15 @@
       <div class="log-sections">
         <section class="log-section" data-reveal>
           <h2>01 / CONTEXT</h2>
-          <p>Designed, assembled, and programmed an autonomous LEGO Mindstorms EV3 robot capable of tracking a black line on a white surface using reflected light intensity.</p>
+          <p>Designed, assembled, and programmed an autonomous LEGO Mindstorms EV3 robot to track a black line on a white surface using reflected light intensity.</p>
         </section>
         <section class="log-section" data-reveal>
           <h2>02 / WHAT WE BUILT &amp; CODED</h2>
-          <p>Equipped the robot with a color sensor (Port 3) and two drive motors (Ports B and C), and wrote the control program in Microsoft MakeCode JavaScript. Implemented an on-brick startup calibration routine (<code>black</code> surface + edge <code>target</code>), an exponential moving filter (60% previous / 40% new reading) to smooth sensor noise, a Proportional-Derivative (PD) steering controller (<code>Kp = 15</code>, <code>Kd = 12</code>), curve speed reduction, and a <code>1200 ms</code> line-loss search routine.</p>
+          <p>Fitted the robot with a color sensor (Port 3) and dual drive motors (Ports B, C). Wrote the MakeCode JavaScript program with on-brick calibration (<code>black</code> + <code>target</code>), an exponential moving filter (60%/40%) to reduce sensor noise, a PD controller (<code>Kp = 15</code>, <code>Kd = 12</code>), curve deceleration, and a 1200ms line-loss sweep routine.</p>
         </section>
         <section class="log-section" data-reveal>
           <h2>03 / TAKEAWAY</h2>
-          <p>Flickering lab lighting shifted raw sensor readings and the robot stalled 40 minutes before final testing—on-brick calibration and tuning the PD constants fixed the issue.</p>
+          <p>Lab lighting flicker destabilized sensor readings—implementing on-brick calibration and tuning PD coefficients resolved the physical environment unpredictability.</p>
         </section>
       </div>
       <figure class="log-figure">
