@@ -46,15 +46,15 @@
       <div class="log-sections">
         <section class="log-section" data-reveal>
           <h2>01 / CONTEXT</h2>
-          <p>I built a two-input OR gate on a breadboard using Resistor-Transistor Logic (RTL).</p>
+          <p>I built a NOT gate (inverter) on a breadboard using Resistor-Transistor Logic (RTL) to see how a single transistor inverts a digital signal at the hardware level.</p>
         </section>
         <section class="log-section" data-reveal>
           <h2>02 / WHAT I ACTUALLY DID</h2>
-          <p>I used a 9V DC supply, parallel NPN bipolar junction transistors (BJTs) with a shared emitter output, base current-limiting resistors, push-button inputs, and a pull-down resistor with an LED indicator to prevent floating states.</p>
+          <p>I used a 9V DC supply, an NPN bipolar junction transistor (BJT), a base current-limiting resistor connected to a push-button input, a collector pull-up resistor, and an LED indicator across the output node to observe the inverted logic states.</p>
         </section>
         <section class="log-section" data-reveal>
           <h2>03 / TAKEAWAY</h2>
-          <p>Pressing either button drove the transistor into saturation and lit the LED (logic <code>1</code>). With both buttons released, the output returned to logic <code>0</code>.</p>
+          <p>When the button was unpressed (input 0), current flowed through the collector resistor and lit the LED (output 1). Pressing the button (input 1) drove the transistor into saturation, pulling the output down to ground and turning the LED off (output 0).</p>
         </section>
       </div>
       <figure class="log-figure">

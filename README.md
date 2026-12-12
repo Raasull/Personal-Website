@@ -42,7 +42,7 @@ The Home and Projects pages link each card directly to its corresponding detail 
 
 #### Project #1: Logic Gates
 
-I built a two-input OR gate on a breadboard using Resistor-Transistor Logic (RTL). The circuit used a 9V supply, parallel NPN transistors, current-limiting and pull-down resistors, push-button inputs, and an LED output. Pressing either button turned on the LED; releasing both returned the output to logic 0.
+I built a NOT gate (inverter) on a breadboard using Resistor-Transistor Logic (RTL) to see how one transistor inverts a digital signal. The circuit used a 9V supply, an NPN transistor, a base current-limiting resistor and push-button input, a collector pull-up resistor, and an LED at the output. With the button unpressed, the LED was on (output 1); pressing it saturated the transistor and pulled the output low (0).
 
 #### Project #2: Hour of Code
 
