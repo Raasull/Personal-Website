@@ -342,83 +342,8 @@ span {
   filter: grayscale(0);
 }
 
-.status-card {
-  margin-top: 24px;
-  padding: 18px 22px;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 12px;
-  background: rgba(255, 255, 255, 0.02);
-}
-
-.status-card-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding-bottom: 13px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
-}
-
-.status-card-header p {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  margin: 0;
-  color: #a4a4a4;
-  font-family: "JetBrains Mono", monospace;
-  font-size: 9px;
-  letter-spacing: 0.08em;
-}
-
-.status-dot {
-  width: 8px;
-  height: 8px;
-  flex: 0 0 8px;
-  border-radius: 50%;
-  background: #a7e6b3;
-  box-shadow: 0 0 0 0 rgba(167, 230, 179, 0.38);
-  animation: status-pulse 2.4s ease-out infinite;
-}
-
-@keyframes status-pulse {
-  0% {
-    box-shadow: 0 0 0 0 rgba(167, 230, 179, 0.38);
-  }
-  70% {
-    box-shadow: 0 0 0 6px rgba(167, 230, 179, 0);
-  }
-  100% {
-    box-shadow: 0 0 0 0 rgba(167, 230, 179, 0);
-  }
-}
-
-.status-rows {
-  display: grid;
-  gap: 10px;
-  margin: 14px 0 0;
-}
-
-.status-row {
-  display: grid;
-  grid-template-columns: minmax(96px, 0.22fr) minmax(0, 1fr);
-  gap: 18px;
-}
-
-.status-row dt {
-  color: #777;
-  font-family: "JetBrains Mono", monospace;
-  font-size: 9px;
-  letter-spacing: 0.08em;
-}
-
-.status-row dd {
-  margin: 0;
-  color: #d3d3d3;
-  font-size: 12px;
-}
-
 .work-section {
-  padding: clamp(28px, 3.5vw, 40px) 0 112px;
+  padding: clamp(64px, 6vw, 80px) 0 112px;
 }
 
 .section-heading {
@@ -1335,7 +1260,7 @@ span {
   }
 
   .work-section {
-    padding: 90px 0 80px;
+    padding: 72px 0 80px;
   }
 
   .work-list {
@@ -1432,7 +1357,7 @@ span {
   }
 
   .work-section {
-    padding: 76px 0 64px;
+    padding: 64px 0 64px;
   }
 
   .section-heading {
@@ -1527,18 +1452,6 @@ span {
     font-size: clamp(44px, 12vw, 64px);
   }
 
-  .status-card {
-    padding: 16px;
-  }
-
-  .status-row {
-    grid-template-columns: 84px minmax(0, 1fr);
-    gap: 12px;
-  }
-
-  .status-row dd {
-    font-size: 11px;
-  }
 
   .detail-metadata {
     display: grid;
@@ -1629,9 +1542,6 @@ span {
     transition-duration: 0.01ms !important;
   }
 
-  .status-dot {
-    animation: none;
-  }
 }
 
 .info-page {
