@@ -328,3 +328,77 @@ Create the needed commits, then add every chat to this Markdown export.
 ### Assistant
 
 Committed the staged platformer and portal updates as `a61176f` (`Add interactive profile platformer and portal`), then appended the recent conversation to this export.
+
+## Recent conversation
+
+### User
+
+Update the real project details and YouTube demos for the RTL logic gate, LEGO Mindstorms EV3, and Hour of AI projects. Sync project cards and About milestones.
+
+### Assistant
+
+Updated the Projects and About pages with the three real project summaries and matching project order. Added 16:9 YouTube frames and direct watch links to all project detail pages.
+
+### User
+
+Remove the `CURRENTLY // BAKU, AZ` telemetry/status card and balance the homepage spacing between the hero and Featured Projects.
+
+### Assistant
+
+Removed the status-card markup and all status-dot/keyframe CSS. Adjusted Featured Projects spacing for desktop and mobile, then verified and pushed the homepage cleanup.
+
+### User
+
+Align the project names and numbers with the official SITE 1101 outline: Logic Gates, Hour of Code, and Robotics.
+
+### Assistant
+
+Updated project titles, subtitles, metadata, card order, and YouTube URLs across Home, Projects, About, and all detail pages.
+
+### User
+
+Add the custom project thumbnail images, replace generic card glyphs, add authentic About card copy, and preserve the existing platformer and monochrome aesthetic.
+
+### Assistant
+
+Integrated `project-1-thumb.jpg`, `project-2-thumb.jpg`, and `project-3-thumb.jpg` across Home and Projects. Updated the About profile text and aligned project milestones. Verified all thumbnails and layouts in desktop and mobile browser checks.
+
+### User
+
+Move the 4/4 Exit Warp Gate from the right edge to the centered ground position and reduce the chance of accidental activation.
+
+### Assistant
+
+Moved the portal to `x: 461, y: 182`, centered the label, and added a reduced core hitbox requiring a clean portal overlap. Kept the magnetization, burst, dark loading overlay, and Projects redirect.
+
+### User
+
+Reduce the jump height and make the header GitHub button a perfect circle.
+
+### Assistant
+
+Reduced the initial jump velocity to `-9.8` and changed the GitHub header action to a fixed 40px circle with a 20px icon.
+
+### User
+
+Replace the inline GitHub SVG with the existing PNG logo asset.
+
+### Assistant
+
+Replaced the inline SVG across all six HTML pages with `assets/images/github-white-icon.png` and styled the logo at 22px inside the circular 40px button.
+
+### User
+
+Clean the About profile-card text and locked states, and keep the bottom project references sharp and aligned.
+
+### Assistant
+
+Replaced placeholder copy with grounded personal writing, changed locked overlays to minimal `LOCKED // HIT BLOCK 0X` labels, hid locked card content cleanly, and polished the project milestone spacing at desktop and mobile widths.
+
+### User
+
+Commit the remaining needed work and continue updating the README and chat export.
+
+### Assistant
+
+Updated `README.md` with the final project, thumbnail, YouTube, About platformer, GitHub logo, and project-alignment details. Appended this full follow-up conversation to `chat-export.md`, preserving the earlier export.
