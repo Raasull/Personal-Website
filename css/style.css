@@ -195,16 +195,17 @@ a {
 }
 
 .header-links .github-link {
-  width: 24px;
-  height: 24px;
-  flex: 0 0 24px;
-  display: flex;
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  flex-shrink: 0;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  border: 0;
-  border-radius: 0;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
   outline: none;
-  background: transparent;
+  background: rgba(255, 255, 255, 0.025);
   box-shadow: none;
   color: #dedede;
   padding: 0;
@@ -212,8 +213,8 @@ a {
 
 .github-icon {
   display: block;
-  width: 24px;
-  height: 24px;
+  width: 20px;
+  height: 20px;
   fill: currentColor;
   opacity: 0.78;
   transition: opacity 0.3s ease;

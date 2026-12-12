@@ -438,7 +438,7 @@ if (document.getElementById('about-game-canvas')) {
   function jump() {
     if (player.grounded !== true) return;
 
-    player.vy = -11.5;
+    player.vy = -9.8;
     player.grounded = false;
     player.scaleX = 1.15;
     player.scaleY = 0.85;
