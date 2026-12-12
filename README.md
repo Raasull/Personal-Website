@@ -23,7 +23,7 @@ The hero introduces me with the heading:
 
 > Hi, I'm Rasul.<br>
 > 17, CS student,<br>
-> a curious person.
+> curious person.
 
 The accompanying introduction is: “I'm a first-year Computer Science student at ADA University. I like experiencing new things, listening to music, and figuring out how systems work.”
 
